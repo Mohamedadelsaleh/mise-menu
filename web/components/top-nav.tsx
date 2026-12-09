@@ -21,7 +21,7 @@ export function TopNav() {
           <span className="font-display text-[20px] font-extrabold tracking-tightish">Mise</span>
           <span className="label hidden sm:inline">kitchen economics</span>
         </Link>
-        <nav className="order-3 flex w-full items-center justify-between gap-1 sm:order-2 sm:w-auto sm:justify-start sm:gap-3">
+        <nav className="order-3 flex w-full flex-wrap items-center gap-x-1 gap-y-1 sm:order-2 sm:w-auto sm:flex-nowrap sm:gap-3">
           {LINKS.map((link) => {
             const active = link.href === '/' ? pathname === '/' : pathname.startsWith(link.href)
             return (

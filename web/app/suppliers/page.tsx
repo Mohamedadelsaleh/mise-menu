@@ -26,12 +26,12 @@ export default async function SuppliersPage() {
       <div className="grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2">
         {data.rows.map((row) => (
           <section key={row.supplier._id} className="card flex flex-col gap-3 p-4">
-            <div className="flex items-start justify-between gap-2">
-              <div>
+            <div className="flex flex-wrap items-start justify-between gap-2">
+              <div className="min-w-0">
                 <h2 className="font-display text-[19px] font-semibold leading-tight">{row.supplier.name}</h2>
-                <p className="label mt-1">{row.supplier.contact}</p>
+                <p className="label mt-1 break-words">{row.supplier.contact}</p>
               </div>
-              <span className="pill bg-bone">{row.supplier.leadDays} day lead</span>
+              <span className="pill bg-bone shrink-0">{row.supplier.leadDays} day lead</span>
             </div>
             <dl className="grid grid-cols-3 gap-2 border-y-2 border-ink py-2">
               <div>
