@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bone text-ink antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tightish;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-card border-2 border-ink bg-paper;
+  }
+  .card-flat {
+    @apply rounded-card border-2 border-ink bg-bone;
+  }
+  .label {
+    @apply text-[11px] font-medium uppercase tracking-label text-soft;
+  }
+  .stat-value {
+    @apply font-display text-[34px] leading-none tracking-tightish;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-pill border-2 border-ink bg-ink px-4 py-2 text-[13px] font-semibold text-paper transition-transform hover:-translate-y-[1px] active:translate-y-0;
+  }
+  .btn-quiet {
+    @apply inline-flex items-center gap-1.5 rounded-pill border-2 border-ink bg-paper px-3 py-1.5 text-[12px] font-semibold transition-colors hover:bg-saffron/40;
+  }
+  .btn-danger {
+    @apply inline-flex items-center gap-1.5 rounded-pill border-2 border-ink bg-paper px-2.5 py-1 text-[11px] font-semibold text-tomato transition-colors hover:bg-tomato hover:text-paper;
+  }
+  .input {
+    @apply w-full rounded-xl border-2 border-ink bg-paper px-3 py-2 text-[14px] outline-none focus:border-sky;
+  }
+  .pill {
+    @apply inline-flex items-center gap-1 rounded-pill border-2 border-ink px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-label;
+  }
+  .th {
+    @apply border-b-2 border-ink px-3 py-2 text-left text-[11px] font-semibold uppercase tracking-label text-soft;
+  }
+  .td {
+    @apply border-b border-ink/10 px-3 py-2.5 text-[13px];
+  }
+  .link-underline {
+    @apply underline decoration-2 underline-offset-4 hover:decoration-tomato;
+  }
+}
