@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mise">
+  <rect width="64" height="64" rx="14" fill="#101010"/>
+  <g transform="rotate(45 32 32)">
+    <rect x="17" y="17" width="30" height="30" rx="7" fill="#F3B61F"/>
+    <circle cx="24" cy="24" r="3.6" fill="#101010"/>
+  </g>
+</svg>
